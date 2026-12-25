@@ -1,6 +1,6 @@
 # Home Library
 
-Jay and Gemma's book collection. The list lives in `api/books.json`, and the website reads from it.
+Jay and Gemma's book collection. The list lives in `src/app/books.json`, which is built into the website.
 
 ## Updating the book list
 

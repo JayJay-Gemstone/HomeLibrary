@@ -1,9 +1,0 @@
-{
-    "navigationFallback": {
-      "rewrite": "index.html",
-      "exclude": ["/*.{css,scss,js,png,jpg,gif,ico}"]
-    },
-    "platform": {
-        "apiRuntime": "dotnet-isolated:10.0"
-    }
-}

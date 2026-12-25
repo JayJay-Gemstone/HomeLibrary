@@ -1,0 +1,46 @@
+<main class="p-4">
+  <div class="mb-4 flex">
+    <input #searchBox (input)="search.set(searchBox.value)" aria-label="Search by title, author or shelf"
+           class="ml-auto w-full rounded-md border border-slate-300 px-3 py-2 sm:w-100 dark:border-slate-600"
+           placeholder="Search by title, author or shelf" type="search"/>
+  </div>
+  <table class="w-full text-left">
+    <thead>
+      <tr class="border-b border-slate-300 dark:border-slate-600">
+        <th class="px-2 py-3" scope="col">Book</th>
+        <th class="px-2 py-3" scope="col">Shelf</th>
+        <th class="px-2 py-3" scope="col">Read By</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (book of books(); track book) {
+        <tr class="border-b border-slate-200 dark:border-slate-700">
+          <td class="px-2 py-3">
+            {{ book.Title }}
+            <span class="block text-sm font-light">{{ book.Author }}</span>
+          </td>
+          <td class="px-2 py-3">{{ book.ShelfLocation ?? '-' }}</td>
+          <td class="px-2 py-3">
+            <div class="flex flex-wrap gap-2">
+              @for (reader of [
+                {name: 'Jay', hasRead: book.IsReadByJay},
+                {name: 'Gemma', hasRead: book.IsReadByGemma}
+              ]; track reader.name) {
+                <span [class]="reader.hasRead
+                        ? 'bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200'
+                        : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'"
+                      class="rounded-md px-2 py-1 text-sm font-bold">
+                  {{ reader.name }}<span class="sr-only">{{ reader.hasRead ? ' has read this' : ' has not read this' }}</span>
+                </span>
+              }
+            </div>
+          </td>
+        </tr>
+      } @empty {
+        <tr>
+          <td class="px-2 py-3" colspan="3">No books found.</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</main>
