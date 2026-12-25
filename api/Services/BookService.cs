@@ -1,52 +1,31 @@
 using System.Text.Json;
 using Gemstone.HomeLibrary.Models;
-using Microsoft.Extensions.Caching.Memory;
-using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.Logging;
 
 namespace Gemstone.HomeLibrary.Services;
 
 /// <inheritdoc cref="IBookService" />
-public class BookService(IServiceProvider services, ILogger<BookService> logger) : IBookService
+/// <remarks>
+///     Registered as a singleton, so the books are only read from disk once.
+///     `books.json` is deployed with the API, so any change to it arrives with a restart.
+/// </remarks>
+public class BookService : IBookService
 {
-    private readonly IMemoryCache _cache = services.GetRequiredService<IMemoryCache>();
+    private readonly IReadOnlyCollection<Book> _books = LoadBooks();
 
     /// <inheritdoc cref="IBookService.GetBooks" />
-    public ICollection<Book> GetBooks()
+    public IReadOnlyCollection<Book> GetBooks() => _books;
+
+    /// <summary>
+    ///     Load the books from the JSON file, ordered by author and then title.
+    /// </summary>
+    private static List<Book> LoadBooks()
     {
-        logger.LogDebug("Fetching books");
+        var path = Path.Combine(AppContext.BaseDirectory, "books.json");
+        var books = JsonSerializer.Deserialize<List<Book>>(File.ReadAllText(path)) ?? [];
 
-        // try and get the books from the cache first, falling back to fetching them from the source
-        var books = _cache.Get<ICollection<Book>>("books") ?? LoadBooks();
-
-        // apply a sensible default ordering to the list
-        books = books
+        return books
             .OrderBy(b => b.Author)
             .ThenBy(b => b.Title)
             .ToList();
-
-        // return the list of books we got
-        return books;
-    }
-
-    /// <summary>
-    ///     Load the books from the underlying data source.
-    /// </summary>
-    private ICollection<Book> LoadBooks()
-    {
-        // try and load from the book JSON data source (it will be readonly until we have a database backing the service).
-        // locally, we can force the location of the file path using `ForceBooksFilePath` in `local.settings.json`.
-        // when running in a Function app, use the recommended path.
-        var path = Environment.GetEnvironmentVariable("ForceBooksFilePath") ??
-                   Environment.GetEnvironmentVariable("HOME") + @"\site\wwwroot\books.json";
-        var books = JsonSerializer
-            .Deserialize<ICollection<Book>>(File.ReadAllText(path)) ?? new List<Book>();
-
-        // save them to the cache for the next call to save on disk/azure storage operations.
-        _cache.Set("books", books);
-        logger.LogDebug("Cached books");
-
-        // return the list we now have
-        return books;
     }
 }

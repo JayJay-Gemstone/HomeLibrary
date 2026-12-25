@@ -1,4 +1,3 @@
-using Gemstone.HomeLibrary.Mapper;
 using Gemstone.HomeLibrary.Services;
 using Microsoft.Azure.Functions.Worker;
 using Microsoft.Azure.Functions.Worker.Builder;
@@ -12,8 +11,6 @@ builder.ConfigureFunctionsWebApplication();
 builder.Services
     .AddApplicationInsightsTelemetryWorkerService()
     .ConfigureFunctionsApplicationInsights()
-    .AddMemoryCache()
-    .AddAutoMapper(typeof(MappingProfile))
-    .AddScoped<IBookService, BookService>();
+    .AddSingleton<IBookService, BookService>();
 
 builder.Build().Run();

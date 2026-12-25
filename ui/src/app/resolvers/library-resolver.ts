@@ -1,13 +1,16 @@
-import { ResolveFn } from '@angular/router';
-import {Library} from '../interfaces/library';
 import {inject} from '@angular/core';
-import {LibraryService} from '../services/library-service';
+import {ResolveFn} from '@angular/router';
 import {catchError, of} from 'rxjs';
+import {Library} from '../interfaces/library';
+import {LibraryService} from '../services/library-service';
 
-export const libraryResolver: ResolveFn<Library | null> = (route, state) => {
-  const _library = inject(LibraryService);
-  return _library.getLibrary()
+/**
+ * Fetch the library before showing the page, or null if it couldn't be loaded.
+ */
+export const libraryResolver: ResolveFn<Library | null> = () =>
+  inject(LibraryService)
+    .getLibrary()
     .pipe(catchError((error) => {
-      return of(null)
-    }))
-};
+      console.error('Failed to load the library', error);
+      return of(null);
+    }));

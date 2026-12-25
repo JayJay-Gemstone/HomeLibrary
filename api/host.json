@@ -8,8 +8,8 @@
       },
       "enableLiveMetricsFilters": true
     },
-    "logLevels": {
-        "default": "Warning"
+    "logLevel": {
+      "default": "Warning"
     }
   }
 }

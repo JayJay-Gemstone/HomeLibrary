@@ -14,9 +14,6 @@ updates:
         patterns:
         - '@tailwindcss/*'
         - 'tailwindcss'
-        - 'tailwindcss-primeui'
-        - '@primeuix/*'
-        - 'primeng'
         - 'postcss'
 
   # Enable version updates for Nuget
