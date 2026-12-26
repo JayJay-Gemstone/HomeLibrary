@@ -15,6 +15,14 @@ updates:
         - '@tailwindcss/*'
         - 'tailwindcss'
         - 'postcss'
+      testing:
+        patterns:
+        - 'vitest'
+        - 'jsdom'
+    ignore:
+      # Angular 22 only supports TypeScript 6.0. Review this when upgrading Angular.
+      - dependency-name: "typescript"
+        versions: [">=6.1"]
 
   # Enable version updates for GitHub Actions
   - package-ecosystem: "github-actions"
