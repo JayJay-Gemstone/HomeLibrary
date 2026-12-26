@@ -3,7 +3,7 @@ version: 2
 updates:
   # Enable version updates for npm
   - package-ecosystem: "npm"
-    directory: "/ui"
+    directory: "/"
     schedule:
       interval: "monthly"
     groups:
@@ -14,20 +14,7 @@ updates:
         patterns:
         - '@tailwindcss/*'
         - 'tailwindcss'
-        - 'tailwindcss-primeui'
-        - '@primeuix/*'
-        - 'primeng'
         - 'postcss'
-
-  # Enable version updates for Nuget
-  - package-ecosystem: "nuget"
-    directory: "/api"
-    schedule:
-      interval: "monthly"
-    groups:
-      dotnet:
-        patterns:
-        - '*'
 
   # Enable version updates for GitHub Actions
   - package-ecosystem: "github-actions"

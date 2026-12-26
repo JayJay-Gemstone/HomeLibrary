@@ -2,29 +2,29 @@
 
 Home Library project. This is a simple, static website that lists our books.
 
+The books are in [`src/app/books.json`](src/app/books.json), which is built into the website.
+
 ### Visiting
 
 The site is accessible at https://thankful-ground-0bfa2ce03.3.azurestaticapps.net/
 
 ### Technologies
 
-#### UI
-
-Node v22.x, Angular v21.x, PrimeNg v21.x, Tailwind
-
-#### API
-
-.Net 9, Azure Function
+Node v24.15+, Angular v22.x, Tailwind
 
 ### Running
 
-To run the application locally you will need to be setup to run an Azure Static Web App for [local development](https://learn.microsoft.com/en-us/azure/static-web-apps/local-development).
-Once ready, run `swa start` to start it. The application will then be accessible on http://localhost:4280
+Run these from the root of the repo:
 
-### Hosting
+| Command | What it does |
+| --- | --- |
+| `npm install` | Installs the dependencies, which is needed the first time |
+| `npm start` | Runs the website on http://localhost:4200 |
+| `npm test` | Runs the tests |
+| `npm run build` | Builds the website into `dist/home-library/browser` |
 
-Both the `ui` and `api` applications are built and deployed to an Azure Static Web App.
+### Hosting & Deployment
 
-### Environments & Deployment
+The build output is plain static files, so it can be hosted anywhere. It is currently deployed to an Azure Static Web App.
 
-There is a single hosting environment. Deployments can be triggered manually for any branch, and they are triggered automatically for any merges into `master`.
+There is a single hosting environment. Deployments can be triggered manually for any branch, and they are triggered automatically for any changes on `main`, other than to Markdown files.

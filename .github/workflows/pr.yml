@@ -12,22 +12,15 @@ jobs:
     steps:
       # Checkout the repo
       - uses: actions/checkout@v6
-      # Install the required Node & .Net versions
+      # Install the required Node version
       - name: Setup Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: '22'
-      - name: Setup .NET
-        uses: actions/setup-dotnet@v5
-        with:
-          dotnet-version: '9.0.x'
+          node-version: '24'
       # Build the application to ensure it builds successfully
       - name: Build Application
-        working-directory: ./ui
         run: |
           npm ci
           npm run build
-      - name: Build API
-        working-directory: ./api
-        run: |
-          dotnet build
+      - name: Test Application
+        run: npm test -- --watch=false
