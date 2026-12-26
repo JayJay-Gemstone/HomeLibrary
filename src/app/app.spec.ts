@@ -40,6 +40,29 @@ describe('App', () => {
     expect(rows()).toHaveLength(library.filter((book) => book.Author === Author).length);
   });
 
+  it('should match words in any order', async () => {
+    const book = library.find(({Author}) => Author.includes(', '))!;
+    const [surname, firstName] = book.Author.split(', ');
+    await searchFor(`${firstName} ${surname} ${book.Title}`);
+
+    expect(rows().some((row) => row.includes(book.Title) && row.includes(book.Author))).toBe(true);
+  });
+
+  it('should match curly apostrophes', async () => {
+    const book = library.find(({Title}) => Title.includes("'"))!;
+    await searchFor(book.Title.replaceAll("'", '’'));
+
+    expect(rows().some((row) => row.includes(book.Title))).toBe(true);
+  });
+
+  it('should show how many books are listed', async () => {
+    const count = () => page.querySelector('[role=status]')?.textContent;
+    expect(count()).toBe(`${library.length} books`);
+
+    await searchFor('not a book we own');
+    expect(count()).toBe('0 books');
+  });
+
   it('should say when no books match the search', async () => {
     await searchFor('not a book we own');
 
