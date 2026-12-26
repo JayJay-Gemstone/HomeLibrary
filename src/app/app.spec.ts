@@ -55,6 +55,29 @@ describe('App', () => {
     expect(rows().some((row) => row.includes(book.Title))).toBe(true);
   });
 
+  it('should suggest filters that complete the word being typed', async () => {
+    const hints = () => Array.from(page.querySelectorAll('[role=search] button'), (hint) => hint.textContent ?? '');
+    expect(hints()).toHaveLength(6);
+
+    await searchFor('pratchett unread:g');
+    expect(hints()).toHaveLength(1);
+    expect(hints()[0]).toContain('unread:gemma');
+
+    await searchFor('pratchett');
+    expect(hints()).toHaveLength(0);
+  });
+
+  it('should use a suggested filter', async () => {
+    await searchFor('pratchett un');
+    page.querySelector<HTMLButtonElement>('[role=search] button')!.click();
+    await fixture.whenStable();
+
+    expect(page.querySelector('input')!.value).toBe('pratchett unread:jay ');
+    expect(page.querySelectorAll('[role=search] button')).toHaveLength(0);
+    expect(rows()).toHaveLength(library.filter((book) =>
+      book.Author.startsWith('Pratchett') && !book.IsReadByJay).length);
+  });
+
   it('should show how many books are listed', async () => {
     const count = () => page.querySelector('[role=status]')?.textContent;
     expect(count()).toBe(`${library.length} books`);
