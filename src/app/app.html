@@ -1,9 +1,11 @@
-<main class="p-4">
-  <div class="mb-4 flex">
+<main class="px-4 pb-4">
+  <header class="sticky top-0 flex flex-wrap items-center gap-x-4 gap-y-2 bg-[color:Canvas] py-4">
+    <h1 class="text-xl font-bold">Home Library</h1>
+    <p role="status">{{ books().length }} {{ books().length === 1 ? 'book' : 'books' }}</p>
     <input #searchBox (input)="search.set(searchBox.value)" aria-label="Search by title, author or shelf"
            class="ml-auto w-full rounded-md border border-slate-300 px-3 py-2 sm:w-100 dark:border-slate-600"
            placeholder="Search by title, author or shelf" type="search"/>
-  </div>
+  </header>
   <table class="w-full text-left">
     <thead>
       <tr class="border-b border-slate-300 dark:border-slate-600">
@@ -29,8 +31,8 @@
                 <span [class]="reader.hasRead
                         ? 'bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200'
                         : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'"
-                      class="rounded-md px-2 py-1 text-sm font-bold">
-                  {{ reader.name }}<span class="sr-only">{{ reader.hasRead ? ' has read this' : ' has not read this' }}</span>
+                      class="rounded-md px-2 py-1 text-sm font-bold whitespace-nowrap">
+                  @if (reader.hasRead) {<span aria-hidden="true">✓ </span>}{{ reader.name }}<span class="sr-only">{{ reader.hasRead ? ' has read this' : ' has not read this' }}</span>
                 </span>
               }
             </div>
