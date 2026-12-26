@@ -77,6 +77,13 @@
     "IsReadByGemma": false
   },
   {
+    "Title": "The Last Word",
+    "Author": "Adams, Taylor",
+    "ShelfLocation": "2.4",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "Leave The World Behind",
     "Author": "Alam, Rumaan",
     "ShelfLocation": "2.4",
@@ -91,8 +98,15 @@
     "IsReadByGemma": true
   },
   {
-    "Title": "Hans Christian Anderson Fairy Tales",
-    "Author": "Anderson, Hans Christian",
+    "Title": "Cryptozoic!",
+    "Author": "Aldiss, Brian",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Hans Christian Andersen Fairy Tales",
+    "Author": "Andersen, Hans Christian",
     "ShelfLocation": "1.1",
     "IsReadByJay": false,
     "IsReadByGemma": false
@@ -100,7 +114,7 @@
   {
     "Title": "Slender Man",
     "Author": "Anon",
-    "ShelfLocation": "2.4",
+    "ShelfLocation": "2.3",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
@@ -175,6 +189,13 @@
     "IsReadByGemma": false
   },
   {
+    "Title": "Five",
+    "Author": "Bannister, Ilona",
+    "ShelfLocation": "1.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "Providence",
     "Author": "Barry, Max",
     "ShelfLocation": "2.4",
@@ -231,6 +252,13 @@
     "IsReadByGemma": true
   },
   {
+    "Title": "Claimed!",
+    "Author": "Bennett, Gertrude Barrows",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "We Had To Remove This Post",
     "Author": "Bervoets, Hanna",
     "ShelfLocation": "2.4",
@@ -280,9 +308,16 @@
     "IsReadByGemma": false
   },
   {
+    "Title": "Troublesome Words",
+    "Author": "Bryson, Bill",
+    "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "Glory",
     "Author": "Bulawayo, NoViolet",
-    "ShelfLocation": "2.4",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -292,6 +327,13 @@
     "ShelfLocation": "2.4",
     "IsReadByJay": false,
     "IsReadByGemma": true
+  },
+  {
+    "Title": "Parable Of The Sower",
+    "Author": "Butler, Octavia E.",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
   },
   {
     "Title": "The Diary Of A Bookseller",
@@ -315,8 +357,22 @@
     "IsReadByGemma": false
   },
   {
+    "Title": "Sky Full Of Elephants",
+    "Author": "Campbell, Cebo",
+    "ShelfLocation": "2.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "Soulless",
     "Author": "Carriger, Gail",
+    "ShelfLocation": "2.4",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "When The Wolf Comes Home",
+    "Author": "Cassidy, Nat",
     "ShelfLocation": "2.4",
     "IsReadByJay": false,
     "IsReadByGemma": false
@@ -327,6 +383,13 @@
     "ShelfLocation": "2.4",
     "IsReadByJay": false,
     "IsReadByGemma": true
+  },
+  {
+    "Title": "Wake Up And Open Your Eyes",
+    "Author": "Chapman, Clay McLeod",
+    "ShelfLocation": "3.2",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
   },
   {
     "Title": "Stories Of Your Life And Others",
@@ -353,6 +416,13 @@
     "Title": "The Sands Of Mars",
     "Author": "Clarke, Arthur C.",
     "ShelfLocation": "1.4",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Ending Writes Itself",
+    "Author": "Clarke, Evelyn",
+    "ShelfLocation": "1.2",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -441,9 +511,37 @@
     "IsReadByGemma": true
   },
   {
+    "Title": "Floating Hotel",
+    "Author": "Curtis, Grace",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "Jack The Ripper & The London Press",
     "Author": "Curtis, L. Perry",
     "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Queen",
+    "Author": "Cutter, Nick",
+    "ShelfLocation": "2.4",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Charlie And The Chocolate Factory",
+    "Author": "Dahl, Roald",
+    "ShelfLocation": "1.1",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Matilda",
+    "Author": "Dahl, Roald",
+    "ShelfLocation": "1.1",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -456,7 +554,7 @@
   },
   {
     "Title": "Dhalgren",
-    "Author": "Delany, Samuel L.",
+    "Author": "Delany, Samuel R.",
     "ShelfLocation": "1.4",
     "IsReadByJay": false,
     "IsReadByGemma": false
@@ -504,9 +602,23 @@
     "IsReadByGemma": false
   },
   {
+    "Title": "Episode Thirteen",
+    "Author": "DiLouie, Craig",
+    "ShelfLocation": "1.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "Dungeon Crawler Carl",
     "Author": "Dinniman, Matt",
-    "ShelfLocation": "1.2",
+    "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Carl's Doomsday Scenario",
+    "Author": "Dinniman, Matt",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -542,6 +654,48 @@
     "Title": "The Poppy Fields",
     "Author": "Erlick, Nikki",
     "ShelfLocation": "1.2",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Wedding People",
+    "Author": "Espach, Alison",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Correspondent",
+    "Author": "Evans, Virginia",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "My Husband's Wife",
+    "Author": "Feeney, Alice",
+    "ShelfLocation": "2.4",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Silverthorn",
+    "Author": "Feist, Raymond E.",
+    "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "A Darkness At Sethanon",
+    "Author": "Feist, Raymond E.",
+    "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Magician",
+    "Author": "Feist, Raymond E.",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -597,7 +751,7 @@
   {
     "Title": "The Woman Who Died A Lot (Thursday Next #7)",
     "Author": "Fforde, Jasper",
-    "ShelfLocation": "2.4",
+    "ShelfLocation": "1.5",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -646,7 +800,7 @@
   {
     "Title": "The Etymologicon",
     "Author": "Forsyth, Mark",
-    "ShelfLocation": "1.3",
+    "ShelfLocation": "2.3",
     "IsReadByJay": true,
     "IsReadByGemma": true
   },
@@ -812,7 +966,7 @@
     "IsReadByGemma": false
   },
   {
-    "Title": "Grimm's Complete Fairytales",
+    "Title": "Grimm's Complete Fairy Tales",
     "Author": "Grimm, Brothers",
     "ShelfLocation": "1.1",
     "IsReadByJay": false,
@@ -822,6 +976,27 @@
     "Title": "Dinotopia",
     "Author": "Gurney, James",
     "ShelfLocation": "4.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Shadow Of The Gods",
+    "Author": "Gwynne, John",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Hunger Of The Gods",
+    "Author": "Gwynne, John",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Fury Of The Gods",
+    "Author": "Gwynne, John",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -850,6 +1025,13 @@
     "Title": "The Examiner",
     "Author": "Hallett, Janice",
     "ShelfLocation": "1.5",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Killer Question",
+    "Author": "Hallett, Janice",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -899,6 +1081,20 @@
     "Title": "Manhattan In Reverse",
     "Author": "Hamilton, Peter F.",
     "ShelfLocation": "1.5",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Reality Dysfunction",
+    "Author": "Hamilton, Peter F.",
+    "ShelfLocation": "1.5",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Pandora's Star (Second Copy)",
+    "Author": "Hamilton, Peter F.",
+    "ShelfLocation": "4.3",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -1024,7 +1220,7 @@
   {
     "Title": "The Lottery (And Other Stories)",
     "Author": "Jackson, Shirley",
-    "ShelfLocation": "2.5",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -1064,6 +1260,13 @@
     "IsReadByGemma": true
   },
   {
+    "Title": "The Buffalo Hunter Hunter",
+    "Author": "Jones, Stephen Graham",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "The Eye Of The World (The Wheel Of Time #1)",
     "Author": "Jordan, Robert",
     "ShelfLocation": null,
@@ -1083,6 +1286,13 @@
     "ShelfLocation": "2.5",
     "IsReadByJay": false,
     "IsReadByGemma": true
+  },
+  {
+    "Title": "Best Offer Wins",
+    "Author": "Kashino, Marisa",
+    "ShelfLocation": "1.2",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
   },
   {
     "Title": "Several People Are Typing",
@@ -1107,21 +1317,21 @@
   },
   {
     "Title": "Before The Coffee Gets Cold",
-    "Author": "Kawaguchi, Toshimazu",
+    "Author": "Kawaguchi, Toshikazu",
     "ShelfLocation": "2.5",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
   {
     "Title": "Before The Coffee Gets Cold: Tales From The Cafe",
-    "Author": "Kawaguchi, Toshimazu",
+    "Author": "Kawaguchi, Toshikazu",
     "ShelfLocation": "2.5",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
   {
     "Title": "Before Your Memory Fades",
-    "Author": "Kawaguchi, Toshimazu",
+    "Author": "Kawaguchi, Toshikazu",
     "ShelfLocation": "2.5",
     "IsReadByJay": false,
     "IsReadByGemma": true
@@ -1139,6 +1349,13 @@
     "ShelfLocation": "1.4",
     "IsReadByJay": false,
     "IsReadByGemma": true
+  },
+  {
+    "Title": "A Love Story From The End Of The World",
+    "Author": "Kim, Juhea",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
   },
   {
     "Title": "The Eyes Are The Best Part",
@@ -1176,7 +1393,7 @@
     "IsReadByGemma": true
   },
   {
-    "Title": "Salem's Lot",
+    "Title": "'Salem's Lot",
     "Author": "King, Stephen",
     "ShelfLocation": "3.1",
     "IsReadByJay": false,
@@ -1211,7 +1428,7 @@
     "IsReadByGemma": false
   },
   {
-    "Title": "The Wastelands (Dark Tower #3)",
+    "Title": "The Waste Lands (Dark Tower #3)",
     "Author": "King, Stephen",
     "ShelfLocation": "3.1",
     "IsReadByJay": false,
@@ -1262,7 +1479,7 @@
   {
     "Title": "The Stand",
     "Author": "King, Stephen",
-    "ShelfLocation": null,
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -1274,11 +1491,25 @@
     "IsReadByGemma": true
   },
   {
+    "Title": "Nine Goblins",
+    "Author": "Kingfisher, T.",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "We Used To Live Here",
     "Author": "Kliewer, Marcus",
     "ShelfLocation": "1.2",
     "IsReadByJay": false,
     "IsReadByGemma": true
+  },
+  {
+    "Title": "The Caretaker",
+    "Author": "Kliewer, Marcus",
+    "ShelfLocation": "1.2",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
   },
   {
     "Title": "The House In The Cerulean Sea",
@@ -1337,6 +1568,13 @@
     "IsReadByGemma": true
   },
   {
+    "Title": "Wretch",
+    "Author": "LaRocca, Eric",
+    "ShelfLocation": "2.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "So Happy For You",
     "Author": "Laskey, Celia",
     "ShelfLocation": "2.5",
@@ -1374,7 +1612,7 @@
   {
     "Title": "Perilous Times",
     "Author": "Lee, Thomas D.",
-    "ShelfLocation": "1.2",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -1421,7 +1659,7 @@
     "IsReadByGemma": false
   },
   {
-    "Title": "The Call Of Cthulhu (And Other Stories)",
+    "Title": "The Call Of Cthulhu (And Other Weird Stories)",
     "Author": "Lovecraft, H.P.",
     "ShelfLocation": "3.2",
     "IsReadByJay": false,
@@ -1429,21 +1667,28 @@
   },
   {
     "Title": "The Three-Body Problem (Remembrance of Earth's Past #1)",
-    "Author": "Lui, Cixin",
+    "Author": "Liu, Cixin",
     "ShelfLocation": "3.2",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
   {
     "Title": "The Dark Forest (Remembrance of Earth's Past #2)",
-    "Author": "Lui, Cixin",
+    "Author": "Liu, Cixin",
     "ShelfLocation": "3.2",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
   {
     "Title": "Death's End (Remembrance of Earth's Past #3)",
-    "Author": "Lui, Cixin",
+    "Author": "Liu, Cixin",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "In The Dream House",
+    "Author": "Machado, Carmen Maria",
     "ShelfLocation": "3.2",
     "IsReadByJay": false,
     "IsReadByGemma": false
@@ -1458,7 +1703,7 @@
   {
     "Title": "Garth Marenghi's Terrortome",
     "Author": "Marenghi, Garth",
-    "ShelfLocation": null,
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -1521,7 +1766,7 @@
   {
     "Title": "The Shrinking Man",
     "Author": "Matheson, Richard",
-    "ShelfLocation": null,
+    "ShelfLocation": "1.4",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -1540,6 +1785,20 @@
     "IsReadByGemma": true
   },
   {
+    "Title": "Migrations",
+    "Author": "McConaghy, Charlotte",
+    "ShelfLocation": "3.2",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Wild Dark Shore",
+    "Author": "McConaghy, Charlotte",
+    "ShelfLocation": "3.2",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "I'm Glad My Mom Died",
     "Author": "McCurdy, Jennette",
     "ShelfLocation": "1.2",
@@ -1556,14 +1815,14 @@
   {
     "Title": "Never Lie",
     "Author": "McFadden, Freida",
-    "ShelfLocation": "3.2",
+    "ShelfLocation": "4.1",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
   {
     "Title": "The Housemaid",
     "Author": "McFadden, Freida",
-    "ShelfLocation": "3.2",
+    "ShelfLocation": "4.1",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
@@ -1582,9 +1841,37 @@
     "IsReadByGemma": true
   },
   {
+    "Title": "Down Among The Sticks And Bones",
+    "Author": "McGuire, Seanan",
+    "ShelfLocation": "1.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Beneath The Sugar Sky",
+    "Author": "McGuire, Seanan",
+    "ShelfLocation": "1.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "In An Absent Dream",
+    "Author": "McGuire, Seanan",
+    "ShelfLocation": "1.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "Fulgrim (The Horus Heresy)",
     "Author": "McNeill, Graham",
     "ShelfLocation": "4.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "A Kind Of Spark",
+    "Author": "McNicoll, Elle",
+    "ShelfLocation": "1.3",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -1625,14 +1912,14 @@
   },
   {
     "Title": "Manx Fairy Tales",
-    "Author": "Morrison, Sophie",
+    "Author": "Morrison, Sophia",
     "ShelfLocation": "1.1",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
     "Title": "Audition",
-    "Author": "Murakami, Rya",
+    "Author": "Murakami, Ryu",
     "ShelfLocation": "3.2",
     "IsReadByJay": false,
     "IsReadByGemma": true
@@ -1674,7 +1961,7 @@
   },
   {
     "Title": "Sleeping Giants",
-    "Author": "Nuevel, Sylvain",
+    "Author": "Neuvel, Sylvain",
     "ShelfLocation": "3.2",
     "IsReadByJay": false,
     "IsReadByGemma": true
@@ -1692,6 +1979,27 @@
     "ShelfLocation": "3.2",
     "IsReadByJay": false,
     "IsReadByGemma": true
+  },
+  {
+    "Title": "Not With A Bang",
+    "Author": "Oh, Temi",
+    "ShelfLocation": "1.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Binti",
+    "Author": "Okorafor, Nnedi",
+    "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Hex",
+    "Author": "Olde Heuvelt, Thomas",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
   },
   {
     "Title": "1984",
@@ -1718,6 +2026,13 @@
     "Title": "Erebus",
     "Author": "Palin, Michael",
     "ShelfLocation": "3.2",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "A Short Stay In Hell",
+    "Author": "Peck, Steven L.",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -1787,7 +2102,7 @@
   {
     "Title": "Picture Perfect",
     "Author": "Picoult, Jodi",
-    "ShelfLocation": "1.3",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
@@ -1829,7 +2144,7 @@
   {
     "Title": "Harvesting The Heart",
     "Author": "Picoult, Jodi",
-    "ShelfLocation": "3.2",
+    "ShelfLocation": "3.3",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
@@ -1883,7 +2198,7 @@
     "IsReadByGemma": true
   },
   {
-    "Title": "Second Chance",
+    "Title": "Second Glance",
     "Author": "Picoult, Jodi",
     "ShelfLocation": "3.3",
     "IsReadByJay": false,
@@ -1920,7 +2235,7 @@
   {
     "Title": "You Are Fatally Invited",
     "Author": "Pliego, Ande",
-    "ShelfLocation": "2.2",
+    "ShelfLocation": "4.1",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
@@ -1948,54 +2263,54 @@
   {
     "Title": "The Rincewind Trilogy",
     "Author": "Pratchett, Terry",
-    "ShelfLocation": null,
+    "ShelfLocation": "2.4",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
-    "Title": "The Colour Of Magic (VG Edition)",
+    "Title": "The Colour Of Magic (Clothbound)",
     "Author": "Pratchett, Terry",
     "ShelfLocation": "1.3",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
-    "Title": "Hogfather (VG Edition)",
+    "Title": "Hogfather (Clothbound)",
     "Author": "Pratchett, Terry",
     "ShelfLocation": "1.3",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
-    "Title": "Interesting Times (VG Edition)",
+    "Title": "Interesting Times (Clothbound)",
     "Author": "Pratchett, Terry",
     "ShelfLocation": "1.3",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
-    "Title": "Jingo (VG Edition)",
+    "Title": "Jingo (Clothbound)",
     "Author": "Pratchett, Terry",
     "ShelfLocation": "1.3",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
-    "Title": "Reaper Man (VG Edition)",
+    "Title": "Reaper Man (Clothbound)",
     "Author": "Pratchett, Terry",
     "ShelfLocation": "1.3",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
-    "Title": "Small Gods (VG Edition)",
+    "Title": "Small Gods (Clothbound)",
     "Author": "Pratchett, Terry",
     "ShelfLocation": "1.3",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
-    "Title": "Soul Music (VG Edition)",
+    "Title": "Soul Music (Clothbound)",
     "Author": "Pratchett, Terry",
     "ShelfLocation": "1.3",
     "IsReadByJay": false,
@@ -2072,7 +2387,7 @@
     "IsReadByGemma": false
   },
   {
-    "Title": "The lllustrated Eric",
+    "Title": "The Illustrated Eric",
     "Author": "Pratchett, Terry",
     "ShelfLocation": "4.2",
     "IsReadByJay": false,
@@ -2340,7 +2655,7 @@
   {
     "Title": "Unseen Academicals",
     "Author": "Pratchett, Terry",
-    "ShelfLocation": "1.3",
+    "ShelfLocation": "2.2",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -2348,6 +2663,27 @@
     "Title": "The Last Hero",
     "Author": "Pratchett, Terry",
     "ShelfLocation": "4.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Colour Of Magic",
+    "Author": "Pratchett, Terry",
+    "ShelfLocation": "4.1",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Guards! Guards! (Clothbound)",
+    "Author": "Pratchett, Terry",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Thief Of Time (Clothbound)",
+    "Author": "Pratchett, Terry",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -2390,6 +2726,13 @@
     "Title": "Good Omens",
     "Author": "Pratchett, Terry / Gaiman, Neil",
     "ShelfLocation": "4.1",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "There Is No Antimemetics Division",
+    "Author": "qntm",
+    "ShelfLocation": "1.3",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -2536,7 +2879,7 @@
   {
     "Title": "The Greatest Show Off Earth",
     "Author": "Rankin, Robert",
-    "ShelfLocation": "3.3",
+    "ShelfLocation": "3.4",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -2562,7 +2905,7 @@
     "IsReadByGemma": false
   },
   {
-    "Title": "The Hollow Chocolate Bunnies Of The Apocolypse",
+    "Title": "The Hollow Chocolate Bunnies Of The Apocalypse",
     "Author": "Rankin, Robert",
     "ShelfLocation": "1.3",
     "IsReadByJay": false,
@@ -2570,6 +2913,13 @@
   },
   {
     "Title": "Sex And Drugs And Sausage Rolls",
+    "Author": "Rankin, Robert",
+    "ShelfLocation": "3.4",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Knees Up Mother Earth (Second Copy)",
     "Author": "Rankin, Robert",
     "ShelfLocation": "3.4",
     "IsReadByJay": false,
@@ -2675,7 +3025,7 @@
   },
   {
     "Title": "Wasp",
-    "Author": "Russel, Eric Frank",
+    "Author": "Russell, Eric Frank",
     "ShelfLocation": "1.4",
     "IsReadByJay": false,
     "IsReadByGemma": false
@@ -2690,7 +3040,7 @@
   {
     "Title": "Middle Of The Night",
     "Author": "Sager, Riley",
-    "ShelfLocation": "1.3",
+    "ShelfLocation": "4.1",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
@@ -2702,44 +3052,51 @@
     "IsReadByGemma": false
   },
   {
-    "Title": "The Frugal Wizard's Guide For Surviving Medieval England",
+    "Title": "The Frugal Wizard's Handbook For Surviving Medieval England",
     "Author": "Sanderson, Brandon",
-    "ShelfLocation": "3.4",
+    "ShelfLocation": "Study",
     "IsReadByJay": true,
     "IsReadByGemma": false
   },
   {
     "Title": "The Way Of Kings (The Stormlight Archive Book 1)",
     "Author": "Sanderson, Brandon",
-    "ShelfLocation": "1.1",
+    "ShelfLocation": "Study",
     "IsReadByJay": true,
     "IsReadByGemma": false
   },
   {
     "Title": "Words of Radiance (The Stormlight Archive Book 2)",
     "Author": "Sanderson, Brandon",
-    "ShelfLocation": "1.1",
+    "ShelfLocation": "Study",
     "IsReadByJay": true,
     "IsReadByGemma": false
   },
   {
     "Title": "Oathbringer (The Stormlight Archive Book 3)",
     "Author": "Sanderson, Brandon",
-    "ShelfLocation": "1.1",
+    "ShelfLocation": "Study",
     "IsReadByJay": true,
     "IsReadByGemma": false
   },
   {
     "Title": "Rhythm of War (The Stormlight Archive Book 4)",
     "Author": "Sanderson, Brandon",
-    "ShelfLocation": "1.1",
+    "ShelfLocation": "Study",
     "IsReadByJay": true,
     "IsReadByGemma": false
   },
   {
     "Title": "Wind And Truth (The Stormlight Archive Book 5)",
     "Author": "Sanderson, Brandon",
-    "ShelfLocation": "1.1",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Edgedancer",
+    "Author": "Sanderson, Brandon",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -2781,7 +3138,35 @@
   {
     "Title": "The Real Book Of Prehistoric Life",
     "Author": "Shuttlesworth, Dorothy",
-    "ShelfLocation": "1.3",
+    "ShelfLocation": "2.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Centre",
+    "Author": "Siddiqi, Ayesha Manazir",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Fall Of Hyperion",
+    "Author": "Simmons, Dan",
+    "ShelfLocation": "1.4",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Hyperion",
+    "Author": "Simmons, Dan",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Chlorine",
+    "Author": "Song, Jade",
+    "ShelfLocation": "3.4",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -2821,9 +3206,23 @@
     "IsReadByGemma": false
   },
   {
+    "Title": "Hard To Be A God",
+    "Author": "Strugatsky, Arkady & Boris",
+    "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "The Flight Of The Eisenstein (The Horus Heresy)",
     "Author": "Swallow, James",
     "ShelfLocation": "4.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "How To Lose A Goblin In Ten Days",
+    "Author": "Sylva, Jessie",
+    "ShelfLocation": "3.4",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -2836,17 +3235,24 @@
   },
   {
     "Title": "Battle Royale",
-    "Author": "Tahami, Houshun",
-    "ShelfLocation": "3.4",
+    "Author": "Takami, Koushun",
+    "ShelfLocation": "2.3",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
     "Title": "Any Man",
     "Author": "Tamblyn, Amber",
-    "ShelfLocation": "3.4",
+    "ShelfLocation": "2.3",
     "IsReadByJay": false,
     "IsReadByGemma": true
+  },
+  {
+    "Title": "We Are Legion (We Are Bob)",
+    "Author": "Taylor, Dennis E.",
+    "ShelfLocation": "1.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
   },
   {
     "Title": "Cage Of Souls",
@@ -2863,6 +3269,20 @@
     "IsReadByGemma": false
   },
   {
+    "Title": "City Of Last Chances",
+    "Author": "Tchaikovsky, Adrian",
+    "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Service Model",
+    "Author": "Tchaikovsky, Adrian",
+    "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "Bringing Down The Krays",
     "Author": "Teale, Bobby",
     "ShelfLocation": "3.4",
@@ -2871,8 +3291,15 @@
   },
   {
     "Title": "Grass",
-    "Author": "Tepper, Sherri S.",
+    "Author": "Tepper, Sheri S.",
     "ShelfLocation": "1.4",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Some Desperate Glory",
+    "Author": "Tesh, Emily",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -2907,49 +3334,49 @@
   {
     "Title": "Bury Your Gays",
     "Author": "Tingle, Chuck",
-    "ShelfLocation": "4.1",
+    "ShelfLocation": "3.4",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
   {
-    "Title": "Camp Damscus",
+    "Title": "Camp Damascus",
     "Author": "Tingle, Chuck",
-    "ShelfLocation": "4.1",
+    "ShelfLocation": "3.4",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
   {
     "Title": "The Silmarillion",
-    "Author": "Tolkein, J R R",
+    "Author": "Tolkien, J R R",
     "ShelfLocation": "1.1",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
     "Title": "The Fellowship Of The Ring (The Lord Of The Rings #1)",
-    "Author": "Tolkein, J R R",
+    "Author": "Tolkien, J R R",
     "ShelfLocation": "1.1",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
     "Title": "The Two Towers (The Lord Of The Rings #2)",
-    "Author": "Tolkein, J R R",
+    "Author": "Tolkien, J R R",
     "ShelfLocation": "1.1",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
     "Title": "The Return Of The King (The Lord Of The Rings #3)",
-    "Author": "Tolkein, J R R",
+    "Author": "Tolkien, J R R",
     "ShelfLocation": "1.1",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
   {
     "Title": "The Hobbit",
-    "Author": "Tolkein, J R R",
-    "ShelfLocation": "1.1",
+    "Author": "Tolkien, J R R",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -2975,7 +3402,7 @@
     "IsReadByGemma": false
   },
   {
-    "Title": "The Pallbearer's Club",
+    "Title": "The Pallbearers Club",
     "Author": "Tremblay, Paul",
     "ShelfLocation": "4.1",
     "IsReadByJay": false,
@@ -2987,6 +3414,20 @@
     "ShelfLocation": "4.1",
     "IsReadByJay": false,
     "IsReadByGemma": true
+  },
+  {
+    "Title": "Dead But Dreaming Of Electric Sheep",
+    "Author": "Tremblay, Paul",
+    "ShelfLocation": "1.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Of Monsters And Mainframes",
+    "Author": "Truelove, Barbara",
+    "ShelfLocation": "2.3",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
   },
   {
     "Title": "Strange Pictures",
@@ -3003,9 +3444,16 @@
     "IsReadByGemma": true
   },
   {
+    "Title": "Strange Buildings",
+    "Author": "Uketsu",
+    "ShelfLocation": "4.1",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "Annihilation",
     "Author": "Vandermeer, Jeff",
-    "ShelfLocation": "4.1",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -3026,21 +3474,28 @@
   {
     "Title": "Ghosts From The Library",
     "Author": "various",
-    "ShelfLocation": "1.3",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
   {
     "Title": "Eight Ghosts",
     "Author": "various",
-    "ShelfLocation": "1.3",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": true
   },
   {
     "Title": "That Glimpse Of Truth",
     "Author": "various",
-    "ShelfLocation": null,
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "Marvel Encyclopedia",
+    "Author": "various",
+    "ShelfLocation": "4.3",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -3101,6 +3556,20 @@
     "IsReadByGemma": false
   },
   {
+    "Title": "The Deorhord",
+    "Author": "Videen, Hana",
+    "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Ten Books On Architecture",
+    "Author": "Vitruvius",
+    "ShelfLocation": "Study",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "The Sirens Of Titan",
     "Author": "Vonnegut, Kurt",
     "ShelfLocation": "1.4",
@@ -3108,9 +3577,9 @@
     "IsReadByGemma": false
   },
   {
-    "Title": "Slaughterhouse Five",
+    "Title": "Slaughterhouse-Five",
     "Author": "Vonnegut, Kurt",
-    "ShelfLocation": "4.1",
+    "ShelfLocation": "Study",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -3131,7 +3600,7 @@
   {
     "Title": "The Noise Revealed",
     "Author": "Whates, Ian",
-    "ShelfLocation": null,
+    "ShelfLocation": "4.1",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
@@ -3185,6 +3654,20 @@
     "IsReadByGemma": true
   },
   {
+    "Title": "The Book Of The New Sun Vol 1",
+    "Author": "Wolfe, Gene",
+    "ShelfLocation": "1.4",
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "The Book Of The New Sun Vol 2",
+    "Author": "Wolfe, Gene",
+    "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
     "Title": "This Book Is Full Of Spiders",
     "Author": "Wong, David",
     "ShelfLocation": "4.1",
@@ -3202,6 +3685,13 @@
     "Title": "What The Hell Did I Just Read",
     "Author": "Wong, David",
     "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false
+  },
+  {
+    "Title": "John Dies At The End (Second Copy)",
+    "Author": "Wong, David",
+    "ShelfLocation": "2.3",
     "IsReadByJay": false,
     "IsReadByGemma": false
   },
