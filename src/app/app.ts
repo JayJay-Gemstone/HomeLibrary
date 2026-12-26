@@ -1,14 +1,10 @@
 import {Component, computed, signal} from '@angular/core';
 import {Book} from './book';
 import library from './books.json';
+import {searchBooks, suggestFilters} from './search';
 
 const allBooks: Book[] = [...library].sort((a, b) =>
   a.Author.localeCompare(b.Author) || a.Title.localeCompare(b.Title));
-
-/**
- * Lowercase the text and drop any apostrophes, as phones often type curly ones.
- */
-const normalise = (text: string) => text.toLowerCase().replace(/['‘’]/g, '');
 
 @Component({
   selector: 'app-root',
@@ -16,16 +12,13 @@ const normalise = (text: string) => text.toLowerCase().replace(/['‘’]/g, '')
 })
 export class App {
   search = signal('');
+  books = computed(() => searchBooks(allBooks, this.search()));
+  hints = computed(() => suggestFilters(this.search()));
 
   /**
-   * The books that contain every word of the search text, in any order, in their title, author or shelf.
+   * Replace the word being typed with a filter, ready for the next word.
    */
-  books = computed(() => {
-    const words = normalise(this.search()).split(/\s+/);
-
-    return allBooks.filter((book) => {
-      const text = normalise(`${book.Title} ${book.Author} ${book.ShelfLocation ?? ''}`);
-      return words.every((word) => text.includes(word));
-    });
-  });
+  useFilter(filter: string) {
+    this.search.update((search) => search.replace(/\S*$/, `${filter} `));
+  }
 }

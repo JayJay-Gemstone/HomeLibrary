@@ -1,10 +1,29 @@
 <main class="px-4 pb-4">
-  <header class="sticky top-0 flex flex-wrap items-center gap-x-4 gap-y-2 bg-[color:Canvas] py-4">
+  <header class="sticky top-0 z-10 flex flex-wrap items-center gap-x-4 gap-y-2 bg-[color:Canvas] py-4">
     <h1 class="text-xl font-bold">Home Library</h1>
     <p role="status">{{ books().length }} {{ books().length === 1 ? 'book' : 'books' }}</p>
-    <input #searchBox (input)="search.set(searchBox.value)" aria-label="Search by title, author or shelf"
-           class="ml-auto w-full rounded-md border border-slate-300 px-3 py-2 sm:w-100 dark:border-slate-600"
-           placeholder="Search by title, author or shelf" type="search"/>
+    <div (keydown.escape)="searchBox.focus(); searchBox.blur()" class="group relative ml-auto w-full sm:w-100" role="search">
+      <input #searchBox (input)="search.set(searchBox.value)" [value]="search()"
+             aria-label="Search by title, author or shelf" autocapitalize="none" autocomplete="off"
+             class="w-full rounded-md border border-slate-300 px-3 py-2 dark:border-slate-600"
+             placeholder="Search by title, author or shelf" type="search"/>
+      @if (hints().length) {
+        <!-- Shown while the search box or a hint has focus. Preventing mousedown keeps the focus in the search box. -->
+        <ul (mousedown)="$event.preventDefault()" aria-label="Filters"
+            class="absolute inset-x-0 top-full mt-1 hidden overflow-hidden rounded-md border border-slate-300 bg-[color:Canvas] shadow-lg group-focus-within:block dark:border-slate-600">
+          @for (hint of hints(); track hint.filter) {
+            <li>
+              <button (click)="useFilter(hint.filter); searchBox.focus()"
+                      class="flex w-full items-center justify-between gap-4 px-3 py-2.5 text-left hover:bg-slate-100 focus:bg-slate-100 dark:hover:bg-slate-800 dark:focus:bg-slate-800"
+                      type="button">
+                {{ hint.filter }}
+                <span class="text-sm font-light">{{ hint.description }}</span>
+              </button>
+            </li>
+          }
+        </ul>
+      }
+    </div>
   </header>
   <table class="w-full text-left">
     <thead>

@@ -8,6 +8,10 @@ The books are in [`src/app/books.json`](src/app/books.json), which is built into
 
 The site is accessible at https://thankful-ground-0bfa2ce03.3.azurestaticapps.net/
 
+### Searching
+
+Search by any words from the title, author or shelf, in any order. Add `read:` or `unread:` followed by `jay`, `gemma` or `both` to filter by who has read a book, such as `unread:jay pratchett`.
+
 ### Technologies
 
 Node v24.15+, Angular v22.x, Tailwind
