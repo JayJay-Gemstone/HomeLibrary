@@ -7025,14 +7025,14 @@
     "ShelfLocation": null,
     "IsReadByJay": false,
     "IsReadByGemma": false,
-    "Isbn": null,
-    "FirstPublished": null,
-    "Pages": null,
-    "IsFiction": null,
-    "Genre": null,
+    "Isbn": "9781035045686",
+    "FirstPublished": 2024,
+    "Pages": 400,
+    "IsFiction": true,
+    "Genre": "Science Fiction",
     "Series": null,
     "SeriesNumber": null,
-    "Cover": null
+    "Cover": "9781035045686.webp"
   },
   {
     "Title": "Bringing Down The Krays",
