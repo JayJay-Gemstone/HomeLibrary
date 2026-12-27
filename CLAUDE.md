@@ -41,7 +41,10 @@ When editing:
 - Don't guess at spines that can't be read in a photo. List them and ask.
 - Don't remove a book unless asked to.
 - Look up book details by ISBN on Open Library, but prefer the publisher's or a bookshop's page count for our edition.
-- Try Open Library for covers, then Google Books. Check that the image matches our copy, as printings can share an ISBN. Save it as `public/covers/<ISBN>.webp`, up to 240px wide.
+- Try Open Library for covers, then Google Books. Save the image as `public/covers/<ISBN>.webp`, up to 240px wide.
+- Look at every cover before using it, and compare its colours and artwork with a photo of our copy. An ISBN isn't enough, as printings can share one and the sources can show the wrong edition.
+- For a new book, ask for a photo of the whole back cover, not just the barcode. If the back is too plain to compare, ask for the front too.
+- If no image matches our copy, or there's no photo to compare with, leave `Cover` as `null` and ask for a photo of the front.
 - List any details that are uncertain, rather than guessing.
 - Keep the existing formatting (2-space indent), so that each commit shows only the books that changed.
 - Check that the file is still valid JSON before committing.
