@@ -19,11 +19,12 @@ export interface Book {
 }
 
 /**
- * Summarise the known details of a book, such as "2022 · 528 pages · Fantasy · The Tyrant Philosophers #1".
+ * Summarise the known details of a book, such as "2022 · 528 pages · Fantasy · The Tyrant Philosophers #1 · Shelf 2.3".
  */
-export const describeBook = ({FirstPublished, Pages, Genre, Series, SeriesNumber}: Book) => [
+export const describeBook = ({FirstPublished, Pages, Genre, Series, SeriesNumber, ShelfLocation}: Book) => [
   FirstPublished,
   Pages && `${Pages} pages`,
   Genre,
-  Series && (SeriesNumber === null ? Series : `${Series} #${SeriesNumber}`)
+  Series && (SeriesNumber === null ? Series : `${Series} #${SeriesNumber}`),
+  ShelfLocation && `Shelf ${ShelfLocation}`
 ].filter(Boolean).join(' · ');

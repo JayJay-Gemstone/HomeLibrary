@@ -85,6 +85,13 @@ describe('App', () => {
     expect(page.querySelector('tbody img')?.getAttribute('src')).toBe('covers/9781801108447.webp');
   });
 
+  it('should show the shelf of a book', async () => {
+    const book = library.find(({ShelfLocation}) => ShelfLocation)!;
+    await searchFor(`${book.Title} ${book.Author}`);
+
+    expect(rows()[0]).toContain(`Shelf ${book.ShelfLocation}`);
+  });
+
   it('should show how many books are listed', async () => {
     const count = () => page.querySelector('[role=status]')?.textContent;
     expect(count()).toBe(`${library.length} books`);
