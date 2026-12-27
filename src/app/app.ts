@@ -1,5 +1,5 @@
 import {Component, computed, signal} from '@angular/core';
-import {Book} from './book';
+import {Book, describeBook} from './book';
 import library from './books.json';
 import {searchBooks, suggestFilters} from './search';
 
@@ -13,6 +13,7 @@ const allBooks: Book[] = [...library].sort((a, b) =>
 export class App {
   search = signal('');
   books = computed(() => searchBooks(allBooks, this.search()));
+  describe = describeBook;
   hints = computed(() => suggestFilters(this.search()));
 
   /**

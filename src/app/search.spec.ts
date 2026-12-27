@@ -2,7 +2,21 @@ import {Book} from './book';
 import {searchBooks} from './search';
 
 const book = (Title: string, IsReadByJay: boolean, IsReadByGemma: boolean): Book =>
-  ({Title, Author: 'Pratchett, Terry', ShelfLocation: '4.1', IsReadByJay, IsReadByGemma});
+  ({
+    Title,
+    Author: 'Pratchett, Terry',
+    ShelfLocation: '4.1',
+    IsReadByJay,
+    IsReadByGemma,
+    Isbn: null,
+    FirstPublished: null,
+    Pages: null,
+    IsFiction: null,
+    Genre: null,
+    Series: null,
+    SeriesNumber: null,
+    Cover: null
+  });
 
 const books = [
   book('Neither', false, false),
