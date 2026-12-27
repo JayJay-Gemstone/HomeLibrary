@@ -78,6 +78,13 @@ describe('App', () => {
       book.Author.startsWith('Pratchett') && !book.IsReadByJay).length);
   });
 
+  it('should show the cover and details of a book', async () => {
+    await searchFor('city of last chances');
+
+    expect(rows()[0]).toContain('2022 · 528 pages · Fantasy · The Tyrant Philosophers #1');
+    expect(page.querySelector('tbody img')?.getAttribute('src')).toBe('covers/9781801108447.webp');
+  });
+
   it('should show how many books are listed', async () => {
     const count = () => page.querySelector('[role=status]')?.textContent;
     expect(count()).toBe(`${library.length} books`);
