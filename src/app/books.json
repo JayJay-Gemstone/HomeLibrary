@@ -4050,6 +4050,21 @@
     "Cover": null
   },
   {
+    "Title": "Artificial Intelligence: A Guide For Thinking Humans",
+    "Author": "Mitchell, Melanie",
+    "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false,
+    "Isbn": "9780241404836",
+    "FirstPublished": 2019,
+    "Pages": 448,
+    "IsFiction": false,
+    "Genre": "Science & Nature",
+    "Series": null,
+    "SeriesNumber": null,
+    "Cover": null
+  },
+  {
     "Title": "V For Vendetta",
     "Author": "Moore, Alan",
     "ShelfLocation": "4.3",
@@ -6688,6 +6703,21 @@
     "Series": null,
     "SeriesNumber": null,
     "Cover": null
+  },
+  {
+    "Title": "You Look Like A Thing And I Love You",
+    "Author": "Shane, Janelle",
+    "ShelfLocation": null,
+    "IsReadByJay": false,
+    "IsReadByGemma": false,
+    "Isbn": "9781472269010",
+    "FirstPublished": 2019,
+    "Pages": 272,
+    "IsFiction": false,
+    "Genre": "Science & Nature",
+    "Series": null,
+    "SeriesNumber": null,
+    "Cover": "9781472269010.webp"
   },
   {
     "Title": "Wilt",
